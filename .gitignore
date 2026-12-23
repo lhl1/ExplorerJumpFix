@@ -1,0 +1,12 @@
+/out/
+/folder.ico
+/.vs/
+*.user
+*.suo
+*.log
+*.etl
+*.reg
+*.dmp
+*.zip
+*.exe
+*.mp4
